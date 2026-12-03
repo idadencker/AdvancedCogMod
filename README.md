@@ -4,7 +4,7 @@ This repository holds all the assignments for the Advanced Cognitive Modelling c
 
 
 ## Portfolio 1: Matching Pennies Game
-This project implements and evaluates computational strategies for repeated zero-sum interactions in the Matching Pennies game using Python. Two strategy architectures are investigated: an asymmetrical Win-Stay-Lose-Shift (WSLS) agent, incorporating a conditional strategy switch after consecutive wins, and a memory-based agent using a sliding window of the opponent's previous five choices to predict subsequent actions.
+This project implements and evaluates computational strategies for repeated zero-sum interactions in the Matching Pennies game. Two strategy architectures are investigated: an asymmetrical Win-Stay-Lose-Shift (WSLS) agent, incorporating a conditional strategy switch after consecutive wins, and a memory-based agent using a sliding window of the opponent's previous five choices to predict subsequent actions.
 Agent performance is evaluated through simulations against probabilistic random opponents and benchmark strategies. Analyses include action distributions, feedback patterns, and cumulative win rates across repeated trials. The project explores how reinforcement-based behavioural updating and finite-memory heuristics influence strategic performance in repeated competitive interactions.
 
 ## Portfolio 2: STAN model of matching pennies game
